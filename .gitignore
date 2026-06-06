@@ -1,0 +1,14 @@
+# Editor & OS cache files
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# HTTrack & Web Copier logs (if any remain)
+*.log
+*.warc
+hts-cache/
+
+# System or temporary files
+*.tmp
+*.bak
